@@ -1,0 +1,50 @@
+html, body{
+    background: linear-gradient(to bottom right, #214c97, #33cef0);
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.contactForm{
+    display: flex;
+    position: relative;
+    gap: 15px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(255, 255, 255);
+    width: 60%;
+    margin: 0 auto;
+}
+#messageInp{
+    height: 90px;
+}
+input, textarea{
+    width: 75%;
+    height: 30px;
+    padding-left: 10px;
+    box-sizing: border-box;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    margin-top: 40px;
+    font-size: 1.6em;
+}
+textarea{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 10px 0 0 10px;
+}
+button{
+    width: 20%;
+    height: 40px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    background-color: #3175ea;
+    border-radius: 6px;
+    color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
